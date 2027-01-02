@@ -228,6 +228,7 @@ export default function Header({ onOpenCommandPalette }: HeaderProps) {
   const t = useTranslations("header");
   const tc = useTranslations("common");
   const ts = useTranslations("sidebar");
+  const tk = useTranslations("cloudAgents.activityTypes"); // "command" names the ⌘ key
   const { isMobile, open, openMobile } = useSidebar();
   const triggerLabel = isMobile
     ? openMobile
